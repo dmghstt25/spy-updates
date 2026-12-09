@@ -28,9 +28,9 @@
     display:flex;flex-direction:column;}
   .card.chg::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,#f3d488,#b98536);}
 
-  .ch{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:9px;margin-bottom:2px;border-bottom:1px solid rgba(255,255,255,.08);}
-  .nm{font-size:17px;font-weight:600;color:#fff;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;min-width:0;}
-  .nm .sb{color:var(--gold);font-weight:600;}
+  .ch{display:flex;flex-wrap:wrap;row-gap:8px;align-items:center;justify-content:space-between;gap:10px;padding-bottom:9px;margin-bottom:2px;border-bottom:1px solid rgba(255,255,255,.08);}
+  .nm{font-size:17px;font-weight:600;color:#fff;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;min-width:0;white-space:nowrap;}
+  .nm .sb{color:var(--gold);font-weight:600;white-space:nowrap;}
   .st{width:8px;height:8px;border-radius:50%;flex:0 0 auto;}
   .st.on{background:#f3d488;box-shadow:0 0 0 3px rgba(243,212,136,.14);}
   .st.eq{background:transparent;border:1.5px solid rgba(255,255,255,.28);}
@@ -197,7 +197,7 @@
     <div id="card-futhold-nervos" class="card">
       <div class="ch">
         <div class="nm"><span class="st eq"></span>Futhold <span class="sb">· nervos</span></div>
-        <div class="right"><span class="tag exp">dados de 08/12</span><span class="dt">09/12</span><a class="more" href="#det-futhold-nervos" data-det="det-futhold-nervos" aria-expanded="false">Detalhes <span class="ar">&#9662;</span></a></div>
+        <div class="right"><span class="tag exp">dados de 08/12</span><a class="more" href="#det-futhold-nervos" data-det="det-futhold-nervos" aria-expanded="false">Detalhes <span class="ar">&#9662;</span></a></div>
       </div>
       <div class="rows">
         <div class="l">Rotação</div><div class="v"><span class="nw"><span class="pdot" style="--pc:#3EC6D8">FlowNerves</span>&nbsp;<b>65,0%</b></span><br><span class="nw"><span class="pdot" style="--pc:#E0A325">Manuka Nerve</span>&nbsp;<b>35,0%</b></span> <span class="mut nw">(08/12&nbsp;07:00)</span><span class="ln mut">dados de 08/12</span></div>
@@ -214,12 +214,12 @@
     <div id="card-futhold-slimzol" class="card">
       <div class="ch">
         <div class="nm"><span class="st eq"></span>Futhold <span class="sb">· Slimzol</span></div>
-        <div class="right"><span class="tag exp">dados de 08/12</span><span class="dt">09/12</span><a class="more" href="#det-futhold-slimzol" data-det="det-futhold-slimzol" aria-expanded="false">Detalhes <span class="ar">&#9662;</span></a></div>
+        <div class="right"><span class="tag exp">dados de 08/12</span><a class="more" href="#det-futhold-slimzol" data-det="det-futhold-slimzol" aria-expanded="false">Detalhes <span class="ar">&#9662;</span></a></div>
       </div>
       <div class="rows">
         <div class="l">Rotação</div><div class="v"><span class="nw"><span class="pdot" style="--pc:#e6568c">Slimzol</span>&nbsp;<b>100%</b></span> <span class="mut nw">(08/12&nbsp;07:00)</span><span class="ln mut">dados de 08/12</span></div>
         <div class="l">Página/front</div><div class="v">só a página do Slimzol</div>
-        <div class="l">Ads ativos</div><div class="v">0 <span class="mut">(tráfego&nbsp;vem&nbsp;do&nbsp;X)</span></div>
+        <div class="l">Ads ativos</div><div class="v">0 <span class="mut">(domínio&nbsp;da&nbsp;LP&nbsp;não&nbsp;aparece&nbsp;nos&nbsp;anúncios)</span></div>
         <div class="l">Produto novo</div><div class="v"><span class="dash"></span></div>
         <div class="l">VSL nova</div><div class="v"><span class="dash"></span></div>
         <div class="l">Preço</div><div class="v">$158 / $207 / $294</div>
@@ -231,7 +231,7 @@
     <div id="card-pareto" class="card">
       <div class="ch">
         <div class="nm"><span class="st eq"></span>Pareto <span class="sb">· SodaTide</span></div>
-        <div class="right"><span class="tag exp">dados de 08/12</span><span class="dt">09/12</span><a class="more" href="#det-pareto" data-det="det-pareto" aria-expanded="false">Detalhes <span class="ar">&#9662;</span></a></div>
+        <div class="right"><span class="tag exp">dados de 08/12</span><a class="more" href="#det-pareto" data-det="det-pareto" aria-expanded="false">Detalhes <span class="ar">&#9662;</span></a></div>
       </div>
       <div class="rows">
         <div class="l">Rotação</div><div class="v"><span class="nw"><span class="pdot" style="--pc:#4fae7c">Black Friday</span>&nbsp;<b>83,3%</b></span><br><span class="nw"><span class="pdot" style="--pc:#9fdcb9">Christmas Sale</span>&nbsp;<b>16,7%</b></span> <span class="mut nw">(08/12&nbsp;07:00)</span><span class="ln mut">dados de 08/12</span></div>
@@ -348,7 +348,7 @@
       <div class="blk"><div class="bt">Histórico das últimas execuções</div><div class="bx"><table class="tbl"><colgroup><col style="width:46%"><col style="width:54.0%"></colgroup><thead><tr><th>Leitura (Brasília)</th><th>Slimzol</th></tr></thead><tbody><tr><td><b>08/12 07:00</b> <span class="rm">(última leitura)</span></td><td class="n"><b>100%</b></td></tr></tbody></table></div></div>
       <div class="blk"><div class="bt">VSL</div><div class="bx">mesma VSL do Slimzol <span class="note">(a rotação guarda a página em arquivo protegido, sem link direto de vídeo)</span></div></div>
       <div class="blk full"><div class="bt">Preços e kits · checkout</div><div class="bx"><table class="tbl"><colgroup><col style="width:18%"><col style="width:46%"><col style="width:36%"></colgroup><thead><tr><th>Kit</th><th>Preço</th><th>Checkout JVZoo</th></tr></thead><tbody><tr><td>2 potes</td><td>$158 <span class="note">+ $19,99 de frete no checkout</span></td><td><a href="https://www.jvzoo.com/b/119053/459105/99?src=yOj909O&aid=3633133" target="_blank" rel="noopener">checkout 2 potes</a></td></tr><tr><td>3 potes</td><td>$207 <span class="note">+ $19,99 de frete no checkout</span></td><td><a href="https://www.jvzoo.com/b/119053/459149/99?src=yOj909O&aid=3633133" target="_blank" rel="noopener">checkout 3 potes</a></td></tr><tr><td>6 potes</td><td>$294 <span class="note">frete grátis</span></td><td><a href="https://www.jvzoo.com/b/119053/459151/99?src=yOj909O&aid=3633133" target="_blank" rel="noopener">checkout 6 potes</a></td></tr></tbody></table></div></div>
-      <div class="blk"><div class="bt">Ads ativos</div><div class="bx">0 <span class="note">(tráfego vem do X)</span><div style="margin-top:6px"><details class="full-url"><summary>Ver Biblioteca · </summary><a class="u" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;is_targeted_country=false&amp;media_type=all&amp;q=%22SLIMZOLWL.ONLINE%22&amp;search_type=keyword_exact_phrase&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;is_targeted_country=false&amp;media_type=all&amp;q=%22SLIMZOLWL.ONLINE%22&amp;search_type=keyword_exact_phrase&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc</a></details></div><div class="note" style="margin-top:6px">sem contagem nova de 09/12</div></div></div>
+      <div class="blk"><div class="bt">Ads ativos</div><div class="bx">0 <span class="note">(domínio da LP não aparece nos anúncios)</span><div style="margin-top:6px"><details class="full-url"><summary>Ver Biblioteca · </summary><a class="u" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;is_targeted_country=false&amp;media_type=all&amp;q=%22SLIMZOLWL.ONLINE%22&amp;search_type=keyword_exact_phrase&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;is_targeted_country=false&amp;media_type=all&amp;q=%22SLIMZOLWL.ONLINE%22&amp;search_type=keyword_exact_phrase&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc</a></details></div><div class="note" style="margin-top:6px">sem contagem nova de 09/12</div></div></div>
     </div>
   </div>
 
