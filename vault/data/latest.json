@@ -1,0 +1,1351 @@
+{
+ "_schema": {
+  "description": "Atualização diária das rotações dos players de ofertas Nutra (Vault de Funil). Horários em BRT (America/Sao_Paulo, UTC-3).",
+  "date": "dia da atualização (AAAA-MM-DD)",
+  "generated_at_brt": "quando o update foi gerado (dd/mm/aaaa HH:MM BRT)",
+  "compared_with": "dia usado como base de comparação",
+  "summary": "contagens + lista de mudanças por player, players com dados antigos, URLs novas",
+  "summary_changes": "mudanças em texto curto, uma por player que mudou",
+  "players[]": {
+   "key/name/variant": "identificação do player (variant = qual rotação, ex.: nervos, Slimzol)",
+   "type": "pages = rotação de páginas (LPs) · vsl = rotação de VSLs (Kevin)",
+   "status": "ativa | dados_antigos (rotação sem leitura nova; status_label = \"dados de dd/mm\") | sem_link_de_rotacao | sem_leitura_nova",
+   "changed_today": "true se algo mudou frente ao dia anterior",
+   "change_summary": "resumo da mudança",
+   "reading_brt": "horário da leitura usada",
+   "rotation_link": "link da rotação",
+   "rotation_valid_until_brt": "validade do link da rotação",
+   "products[]": "divisão atual por produto (pct = % do tráfego). pages[] traz url, full_url (com todos os parâmetros), pct, vsl_id. vsls[] (Kevin) traz vsl_id, pct, acessos e download_url",
+   "previous_products[]": "divisão do dia anterior",
+   "checkout/price/new_product/new_vsl": "textos do card",
+   "active_ads[]": "ads ativos por biblioteca/domínio: contagem, data, anterior, produtos, library_url (Biblioteca de Anúncios do Facebook)",
+   "new_urls_today": "URLs que apareceram pela primeira vez hoje",
+   "fields": "todas as linhas do card como {text, changed}",
+   "notes[]": "blocos fixos de detalhe (preços e kits, checkouts com links, VSL, prints)",
+   "pot_images": "imagens dos potes (caminho relativo ao site)"
+  }
+ },
+ "schema_version": "1.0",
+ "date": "2026-12-11",
+ "date_br": "11/12/2026",
+ "weekday": "sexta",
+ "generated_at_brt": "11/12/2026 11:21",
+ "timezone": "America/Sao_Paulo (BRT, UTC-3)",
+ "compared_with": "2026-12-10",
+ "summary": {
+  "active_rotations": 4,
+  "players_total": 8,
+  "players_changed": 4,
+  "changes": [
+   {
+    "player": "Ralph",
+    "change": "HoneyFil 100→75 / +HeroMax 25; VSL nova; páginas"
+   },
+   {
+    "player": "Kevin",
+    "change": "Soda Honey Boost 42→51,3 / Honey Jell Power 49,4→32,1 / Maxentra 7,4→16,7"
+   },
+   {
+    "player": "Wave",
+    "change": "páginas"
+   },
+   {
+    "player": "Acharaf",
+    "change": "ads"
+   }
+  ],
+  "old_data": [
+   "Futhold nervos · dados de 08/12",
+   "Futhold Slimzol · dados de 08/12",
+   "Pareto SodaTide · dados de 08/12"
+  ],
+  "without_rotation_link": [
+   "Acharaf"
+  ],
+  "rotations_ending_within_24h": [],
+  "new_urls": [
+   {
+    "url": "healthnewsletters.life/hrmax",
+    "product": "HeroMax"
+   }
+  ]
+ },
+ "summary_changes": [
+  "Ralph: HoneyFil 100→75 / +HeroMax 25; VSL nova; páginas",
+  "Kevin: Soda Honey Boost 42→51,3 / Honey Jell Power 49,4→32,1 / Maxentra 7,4→16,7",
+  "Wave: páginas",
+  "Acharaf: ads"
+ ],
+ "players": [
+  {
+   "key": "ralph",
+   "name": "Ralph",
+   "variant": null,
+   "type": "pages",
+   "status": "ativa",
+   "status_label": "rotação ativa",
+   "changed_today": true,
+   "change_summary": "HoneyFil 100→75 / +HeroMax 25; VSL nova; páginas",
+   "reading_brt": "11/12/2026 07:00",
+   "execution_id": 9388,
+   "rotation_link": "https://lisa.ovelho.pro/p/a9d5e624-7526-4c1f-a5fb-c9f9f97368db",
+   "rotation_valid_until_brt": "16/12/2026 11:24",
+   "products": [
+    {
+     "product": "HoneyFil",
+     "label": "HoneyFil",
+     "pct": 75.0,
+     "color": "#f3d488",
+     "pages": [
+      {
+       "url": "healthnewsletters.life/hfelonpodcp",
+       "full_url": "https://www.healthnewsletters.life/hfelonpodcp?media_type=video&utm_source=FB&utm_campaign=%5BCA+-+ICAG-+07%5D%5BADS01%5D%5B1-50-1%5D%5B26_11_07%5D%7C52566294917134&utm_medium=%5BADS01%5D_CJ46%7C52566295280334&utm_content=ADS01%7C52566295459934&utm_term=Instagram_Feed&cid=20987664522&placement=Instagram_Feed&ad_id=52566295459934&e3c8enz8=dcoe30t8&fbclid=PAaWdyZAWIqQRleHRuA2FlbQEwAHBkb2YCYWRpZAAAL88LZorWc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnfCJCHeEVfkT1zrvtMoNrWWz5l40qLAYUljuW1PTJiVQUF_ovS2TZOl6sVwA_aem_cuU5qGGyVjO7f5F3DkZKBg&utm_id=52566294917134&twrclid=104863004763697152",
+       "pct": 75.0,
+       "vsl_id": "6a95ae215f1be2f95f4af14c",
+       "vsl_player_url": "https://player.ovelho.pro/?https://cdn.converteai.net/ef8db602-40be-44e5-8a8d-3eee88f01eb4/6a95ae215f1be2f95f4af14c/main.m3u8"
+      }
+     ]
+    },
+    {
+     "product": "HeroMax",
+     "label": "HeroMax",
+     "pct": 25.0,
+     "color": "#c9a227",
+     "pages": [
+      {
+       "url": "healthnewsletters.life/hrmax",
+       "full_url": "https://www.healthnewsletters.life/hrmax?media_type=video&utm_source=FB&utm_campaign=%5BCA+-+ICAG-+07%5D%5BADS01%5D%5B1-50-1%5D%5B26_11_07%5D%7C52566294917134&utm_medium=%5BADS01%5D_CJ46%7C52566295280334&utm_content=ADS01%7C52566295459934&utm_term=Instagram_Feed&cid=20987664522&placement=Instagram_Feed&ad_id=52566295459934&e3c8enz8=dcoe30t8&fbclid=PAaWdyZAWIqVJleHRuA2FlbQEwAHBkb2YCYWRpZAAAL88LZorWc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnfCJCHeEVfkT1zrvtMoNrWWz5l40qLAYUljuW1PTJiVQUF_ovS2TZOl6sVwA_aem_cuU5qGGyVjO7f5F3DkZKBg&utm_id=52566294917134&twrclid=104863135105888256",
+       "pct": 25.0,
+       "vsl_id": "6acae4f2055f04abdea5dcf0",
+       "vsl_player_url": "https://player.ovelho.pro/?https://cdn.converteai.net/ef8db602-40be-44e5-8a8d-3eee88f01eb4/6acae4f2055f04abdea5dcf0/main.m3u8"
+      }
+     ]
+    }
+   ],
+   "previous_products": [
+    {
+     "product": "HoneyFil",
+     "pct": 100.0
+    }
+   ],
+   "checkout": "CartPanda",
+   "price": "$158 / $207 / $294",
+   "new_product": "não",
+   "new_vsl": "sim, a página nova de HeroMax usa outra VSL",
+   "active_ads": [
+    {
+     "library": "mens-health.life",
+     "short_name": "mens-health.life",
+     "active_ads": "~220",
+     "count_date": "07/12",
+     "previous": "~14 mil",
+     "previous_date": "22/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22MENS-HEALTH.LIFE%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": true
+    },
+    {
+     "library": "healthnewsletters.life",
+     "short_name": "healthnewsletters.life",
+     "active_ads": "0",
+     "count_date": "07/12",
+     "previous": null,
+     "previous_date": null,
+     "products": [],
+     "library_url": null,
+     "shown_on_card": false
+    }
+   ],
+   "new_urls_today": [
+    "healthnewsletters.life/hrmax"
+   ],
+   "fields": {
+    "rotation": {
+     "text": "HoneyFil 75,0% · HeroMax 25,0% (11/12 07:00) · no update de 10/12: · HoneyFil 100%",
+     "changed": true
+    },
+    "pages_front": {
+     "text": "entrou uma página nova de HeroMax (25,0%); as páginas de HoneyFil saíram",
+     "changed": true
+    },
+    "active_ads": {
+     "text": "mens-health.life ~220 (eram ~14 mil em 22/11)",
+     "changed": false
+    },
+    "new_product": {
+     "text": "não",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "sim, a página nova de HeroMax usa outra VSL",
+     "changed": true
+    },
+    "price": {
+     "text": "$158 / $207 / $294",
+     "changed": false
+    },
+    "checkout": {
+     "text": "CartPanda",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [
+    "assets/heromax.webp",
+    "assets/honeyfil.webp"
+   ],
+   "notes": [
+    {
+     "title": "Potes",
+     "text": "HeroMax · HoneyFil (saiu)",
+     "links": [],
+     "images": [
+      "assets/heromax.webp",
+      "assets/honeyfil.webp"
+     ]
+    },
+    {
+     "title": "Preços e kits · checkout",
+     "text": "Kit | Preço | Checkout CartPanda (HeroMax, igual nas duas páginas) · 2 potes | $158 | checkout 2 potes · 3 potes | $207 | checkout 3 potes · 6 potes | $294 | checkout 6 potes",
+     "links": [
+      "https://hr-marketplace.mycartpanda.com/checkout/211317115:1?afid=zmqtvZMP2p",
+      "https://hr-marketplace.mycartpanda.com/checkout/211317116:1?afid=zmqtvZMP2p",
+      "https://hr-marketplace.mycartpanda.com/checkout/211317118:1?afid=zmqtvZMP2p"
+     ],
+     "images": []
+    }
+   ]
+  },
+  {
+   "key": "kevin",
+   "name": "Kevin",
+   "variant": null,
+   "type": "vsl",
+   "status": "ativa",
+   "status_label": "rotação ativa",
+   "changed_today": true,
+   "change_summary": "Soda Honey Boost 42→51,3 / Honey Jell Power 49,4→32,1 / Maxentra 7,4→16,7",
+   "reading_brt": "11/12/2026 07:00",
+   "execution_id": 9392,
+   "rotation_link": "https://lisa.ovelho.pro/p/598b58fe-debb-4ac7-8667-41413161dd8e",
+   "rotation_valid_until_brt": "13/12/2026 20:48",
+   "products": [
+    {
+     "product": "Soda Honey Boost",
+     "label": "Soda Honey Boost",
+     "pct": 51.3,
+     "color": "#f08a3a",
+     "accesses": 40,
+     "vsls": [
+      {
+       "vsl_id": "6b172ecf8fc89026fa588b2a",
+       "pct": 17.9,
+       "accesses": 14,
+       "download_url": "https://lisa.ovelho.pro/dl/m1fb0G7JpkXWrR6mJSRpdq1FPrP7N1Pp/6b172ecf8fc89026fa588b2a.mp4"
+      },
+      {
+       "vsl_id": "6b10d7b7caecb8bae505bbd3",
+       "pct": 11.5,
+       "accesses": 9,
+       "download_url": "https://lisa.ovelho.pro/dl/FGpIH0GXLBD9pPQoDxifrgPHj7B1eqBj/6b10d7b7caecb8bae505bbd3.mp4"
+      },
+      {
+       "vsl_id": "6b1995837ba8d10b87dc9e2e",
+       "pct": 5.1,
+       "accesses": 4,
+       "download_url": "https://lisa.ovelho.pro/dl/tHjbtRGvM9njy7-3lTuCquZrpg1EYz04/6b1995837ba8d10b87dc9e2e.mp4"
+      },
+      {
+       "vsl_id": "6b185f107ba8d10b87dbcff5",
+       "pct": 5.1,
+       "accesses": 4,
+       "download_url": "https://lisa.ovelho.pro/dl/Q_oe2IEujxwZ0ISvSVjkQNzqp2MA-w5I/6b185f107ba8d10b87dbcff5.mp4"
+      },
+      {
+       "vsl_id": "6ad78b6902ee110baacf2dec",
+       "pct": 3.8,
+       "accesses": 3,
+       "download_url": "https://lisa.ovelho.pro/dl/tHKHySxoHp0zWXw1tnOFzqa3iAnyGiJ7/6ad78b6902ee110baacf2dec.mp4"
+      },
+      {
+       "vsl_id": "6b181bd640cbcfe12343b983",
+       "pct": 2.6,
+       "accesses": 2,
+       "download_url": "https://lisa.ovelho.pro/dl/ZzUfG9L7X9JQr0wwgKGLSDMH9DkEPFqL/6b181bd640cbcfe12343b983.mp4"
+      },
+      {
+       "vsl_id": "6b188a9d47f0d0c98a37b085",
+       "pct": 2.6,
+       "accesses": 2,
+       "download_url": "https://lisa.ovelho.pro/dl/fN2x8iNeMfjhcOL16eh9gq_iqgMZf0dY/6b188a9d47f0d0c98a37b085.mp4"
+      },
+      {
+       "vsl_id": "6b14962e47f0d0c98a354ce1",
+       "pct": 1.3,
+       "accesses": 1,
+       "download_url": "https://lisa.ovelho.pro/dl/7alFKurxjNsIVPtukX_4QiLTveg_wwIY/6b14962e47f0d0c98a354ce1.mp4"
+      },
+      {
+       "vsl_id": "6b183ff7c8c368c05904ddcd",
+       "pct": 1.3,
+       "accesses": 1,
+       "download_url": "https://lisa.ovelho.pro/dl/nEJJe8nxrzMbAHOdmNRjV7-PCX4YdJjm/6b183ff7c8c368c05904ddcd.mp4"
+      }
+     ]
+    },
+    {
+     "product": "Honey Jell Power",
+     "label": "Honey Jell Power",
+     "pct": 32.1,
+     "color": "#3f8cff",
+     "accesses": 25,
+     "vsls": [
+      {
+       "vsl_id": "6b19683789d80b58ef3bcb66",
+       "pct": 20.5,
+       "accesses": 16,
+       "download_url": "https://lisa.ovelho.pro/dl/eQIYNLqnpzasM0nXOPZOO_O0IrebuPbq/6b19683789d80b58ef3bcb66.mp4"
+      },
+      {
+       "vsl_id": "6b17ea288fc89026fa58f9d7",
+       "pct": 5.1,
+       "accesses": 4,
+       "download_url": "https://lisa.ovelho.pro/dl/OzNKhT_v9R4beDZ6WqrPMynfdsXEgD-b/6b17ea288fc89026fa58f9d7.mp4"
+      },
+      {
+       "vsl_id": "6b1082c183fd86a1a3f00b1d",
+       "pct": 3.8,
+       "accesses": 3,
+       "download_url": "https://lisa.ovelho.pro/dl/FIhcuqX97DFjn0G6-7_wuyqUHKadBRNH/6b1082c183fd86a1a3f00b1d.mp4"
+      },
+      {
+       "vsl_id": "6b109010609685145969e170",
+       "pct": 2.6,
+       "accesses": 2,
+       "download_url": "https://lisa.ovelho.pro/dl/FJz_5FdgDjgJdGVwFShsGn7AZHE8MJ__/6b109010609685145969e170.mp4"
+      }
+     ]
+    },
+    {
+     "product": "Maxentra",
+     "label": "Maxentra",
+     "pct": 16.7,
+     "color": "#9AA7B8",
+     "accesses": 13,
+     "vsls": [
+      {
+       "vsl_id": "6b17244999bc50f77795f05a",
+       "pct": 16.7,
+       "accesses": 13,
+       "download_url": "https://lisa.ovelho.pro/dl/uguQqhDpAe7glXmhCk4tyNbilCiFg09T/6b17244999bc50f77795f05a.mp4"
+      }
+     ]
+    }
+   ],
+   "previous_products": [
+    {
+     "product": "Honey Jell Power",
+     "pct": 49.4
+    },
+    {
+     "product": "Soda Honey Boost",
+     "pct": 42.0
+    },
+    {
+     "product": "Maxentra",
+     "pct": 7.4
+    },
+    {
+     "product": "Sentinel Honey Peak",
+     "pct": 1.2
+    }
+   ],
+   "checkout": "PagAmerican",
+   "price": "6 potes $294 (Honey Jell Power)",
+   "new_product": "Maxentra",
+   "new_vsl": "não",
+   "active_ads": [
+    {
+     "library": "metalmecanicabahiaquick.com",
+     "short_name": "metalmecanica",
+     "active_ads": "~280",
+     "count_date": "06/12",
+     "previous": "~1.100",
+     "previous_date": "30/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22METALMECANICABAHIAQUICK.COM%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": true
+    },
+    {
+     "library": "buckbrushpro.com",
+     "short_name": "buckbrushpro.com",
+     "active_ads": "~74",
+     "count_date": "06/12",
+     "previous": "84",
+     "previous_date": "30/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22BUCKBRUSHPRO.COM%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": false
+    },
+    {
+     "library": "cimcomercialapex.com",
+     "short_name": "cimcomercial",
+     "active_ads": "~10",
+     "count_date": "06/12",
+     "previous": "~310",
+     "previous_date": "30/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22CIMCOMERCIALAPEX.COM%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": true
+    },
+    {
+     "library": "fontandbundle.com",
+     "short_name": "fontandbundle.com",
+     "active_ads": "~6",
+     "count_date": "06/12",
+     "previous": "82",
+     "previous_date": "30/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22FONTANDBUNDLE.COM%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": false
+    },
+    {
+     "library": "anayaescapecircle.com",
+     "short_name": "anaya",
+     "active_ads": "0",
+     "count_date": "06/12",
+     "previous": "~340",
+     "previous_date": "30/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22ANAYAESCAPECIRCLE.COM%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": true
+    }
+   ],
+   "new_urls_today": [],
+   "fields": {
+    "rotation": {
+     "text": "Soda Honey Boost 51,3% · Honey Jell Power 32,1% · Maxentra 16,7% (11/12 07:00) · no update de 10/12: · Honey Jell Power 49,4% / Soda Honey Boost 42% / Maxentra 7,4% / Sentinel Honey Peak 1,2%",
+     "changed": true
+    },
+    "pages_front": {
+     "text": "LP com cloaker, não aberta",
+     "changed": false
+    },
+    "active_ads": {
+     "text": "(06/12 vs 30/11) · metalmecanica ~1.100 → ~280 · cimcomercial ~310 → ~10 · anaya ~340 → 0",
+     "changed": false
+    },
+    "new_product": {
+     "text": "Maxentra",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "não",
+     "changed": false
+    },
+    "price": {
+     "text": "6 potes $294 (Honey Jell Power)",
+     "changed": false
+    },
+    "checkout": {
+     "text": "PagAmerican",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [
+    "assets/honeyjell.webp",
+    "assets/sodahoney.webp"
+   ],
+   "notes": [
+    {
+     "title": "Potes",
+     "text": "Soda Honey Boost · Honey Jell Power",
+     "links": [],
+     "images": [
+      "assets/sodahoney.webp",
+      "assets/honeyjell.webp"
+     ]
+    },
+    {
+     "title": "Página/front",
+     "text": "a rotação só entrega VSLs, sem URL de página. LP com cloaker, não aberta",
+     "links": [],
+     "images": []
+    },
+    {
+     "title": "Preços e kits · checkout",
+     "text": "Soda Honey Boost: 6 frascos $294 (na VSL) · Honey Jell Power: 6 potes $294 · Checkout PagAmerican (link do checkout não aparece na rotação)",
+     "links": [],
+     "images": []
+    }
+   ]
+  },
+  {
+   "key": "wave",
+   "name": "Wave",
+   "variant": null,
+   "type": "pages",
+   "status": "ativa",
+   "status_label": "rotação ativa",
+   "changed_today": true,
+   "change_summary": "páginas",
+   "reading_brt": "11/12/2026 07:00",
+   "execution_id": 7893,
+   "rotation_link": "https://lisa.ovelho.pro/r/2b65203d-3b03-483a-a9b7-cbd85e8d22b9",
+   "rotation_valid_until_brt": "16/12/2026 13:04",
+   "products": [
+    {
+     "product": "Soda Burn",
+     "label": "Soda Burn",
+     "pct": 100.0,
+     "color": "#E8613C",
+     "pages": [
+      {
+       "url": "healthtoday1.com/wl/f1/vsl2/sodaburn-cartpanda/fb/sq1/pv-today-quiz-black-fridy-l1-ml47",
+       "full_url": "https://healthtoday1.com/wl/f1/vsl2/sodaburn-cartpanda/fb/sq1/pv-today-quiz-black-fridy-l1-ml47/?utm_term=6b1bcf91c466599849bd5a80&rtkcid=6b1bcf91c466599849bd5a80&rtkcmpid=6aff26122aa216cef5a12d74&rtkupdclickid=6b1bcf91c466599849bd5a80",
+       "pct": 63.3,
+       "vsl_id": null,
+       "vsl_player_url": null
+      },
+      {
+       "url": "healthtoday1.com/wl/f1/vsl1/sodaburn-cartpanda/fb/sq1/pv-today-quiz-black-fridy-l1-ml51",
+       "full_url": "https://healthtoday1.com/wl/f1/vsl1/sodaburn-cartpanda/fb/sq1/pv-today-quiz-black-fridy-l1-ml51/?rtkcid=6b1bcf962d88e0b8fc487719&rtkcmpid=6aff26122aa216cef5a12d74&rtkupdclickid=6b1bcf962d88e0b8fc487719",
+       "pct": 36.7,
+       "vsl_id": null,
+       "vsl_player_url": null
+      }
+     ]
+    }
+   ],
+   "previous_products": [
+    {
+     "product": "Soda Burn",
+     "pct": 100.0
+    }
+   ],
+   "checkout": "CartPanda e BuyGoods",
+   "price": "6 potes · $294",
+   "new_product": "não",
+   "new_vsl": "não",
+   "active_ads": [
+    {
+     "library": "lp.thewellroutine.online",
+     "short_name": "lp.thewellroutine.online",
+     "active_ads": "960",
+     "count_date": "09/12",
+     "previous": null,
+     "previous_date": null,
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=%22lp.thewellroutine.online%22&search_type=keyword_exact_phrase&sort_data[direction]=desc&sort_data[mode]=total_impressions",
+     "shown_on_card": true
+    }
+   ],
+   "new_urls_today": [],
+   "fields": {
+    "rotation": {
+     "text": "Soda Burn 100% (11/12 07:00) · em 2 páginas: 63,3% e 36,7%",
+     "changed": false
+    },
+    "pages_front": {
+     "text": "a página de Soda Burn saiu",
+     "changed": true
+    },
+    "active_ads": {
+     "text": "lp.thewellroutine.online 960",
+     "changed": false
+    },
+    "new_product": {
+     "text": "não",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "não",
+     "changed": false
+    },
+    "price": {
+     "text": "6 potes · $294",
+     "changed": false
+    },
+    "checkout": {
+     "text": "CartPanda e BuyGoods",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [],
+   "notes": []
+  },
+  {
+   "key": "iron",
+   "name": "Iron",
+   "variant": null,
+   "type": "pages",
+   "status": "ativa",
+   "status_label": "rotação ativa",
+   "changed_today": false,
+   "change_summary": null,
+   "reading_brt": "11/12/2026 07:00",
+   "execution_id": 9399,
+   "rotation_link": "https://lisa.ovelho.pro/p/7e6f173e-7d50-4652-8c1a-edbe96b60cd6",
+   "rotation_valid_until_brt": "14/12/2026 21:30",
+   "products": [
+    {
+     "product": "HoneyFil",
+     "label": "HoneyFil",
+     "pct": 100.0,
+     "color": "#f3d488",
+     "pages": [
+      {
+       "url": "dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml33-feplo",
+       "full_url": "https://dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml33-feplo/?utm_source=facebook&utm_medium=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D_01&utm_campaign=%5BHF%5D%5BCBO%5D%5BBID%5D%5BCATALOG%5D%5BTE37%5D%5BEMH%5D%5BAD99-H3-V1-HSG-ALPHA%5D%5Bb+e+m+fotografias+CA+07%5D+0712+1-5-4&utm_content=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D&utm_term=Facebook_Mobile_Feed&rtkcid=6b1bd353901254abd592e661&rtkcmpid=6b104f4144dbf6750341c09e",
+       "pct": 94.9,
+       "vsl_id": "6b106d67f6525a8933e8d0e5",
+       "vsl_player_url": "https://player.ovelho.pro/?https://cdn.converteai.net/96726dd7-f5c4-4a37-b3f8-437add73b609/6b106d67f6525a8933e8d0e5/main.m3u8"
+      },
+      {
+       "url": "dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml45-xyenw",
+       "full_url": "https://dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml45-xyenw/?utm_source=facebook&utm_medium=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D_01&utm_campaign=%5BHF%5D%5BCBO%5D%5BBID%5D%5BCATALOG%5D%5BTE37%5D%5BEMH%5D%5BAD99-H3-V1-HSG-ALPHA%5D%5Bb+e+m+fotografias+CA+07%5D+0712+1-5-4&utm_content=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D&utm_term=Facebook_Mobile_Feed&rtkcid=6b1bd45894edc10541b65def&rtkcmpid=6b104f4144dbf6750341c09e",
+       "pct": 2.5,
+       "vsl_id": "6b106e1e6d4838ba143bc81c",
+       "vsl_player_url": "https://player.ovelho.pro/?https://cdn.converteai.net/96726dd7-f5c4-4a37-b3f8-437add73b609/6b106e1e6d4838ba143bc81c/main.m3u8"
+      },
+      {
+       "url": "dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml11-brcjv",
+       "full_url": "https://dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml11-brcjv/?utm_source=facebook&utm_medium=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D_01&utm_campaign=%5BHF%5D%5BCBO%5D%5BBID%5D%5BCATALOG%5D%5BTE37%5D%5BEMH%5D%5BAD99-H3-V1-HSG-ALPHA%5D%5Bb+e+m+fotografias+CA+07%5D+0712+1-5-4&utm_content=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D&utm_term=Facebook_Mobile_Feed&rtkcid=6b1bd501901254abd593323a&rtkcmpid=6b104f4144dbf6750341c09e",
+       "pct": 1.3,
+       "vsl_id": "6adf6a2b5fa588e56e4f0514",
+       "vsl_player_url": "https://player.ovelho.pro/?https://cdn.converteai.net/96726dd7-f5c4-4a37-b3f8-437add73b609/6adf6a2b5fa588e56e4f0514/main.m3u8"
+      },
+      {
+       "url": "dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml39-ojq8g",
+       "full_url": "https://dailyhoneyreport.com/fb-hf804-of60-l1-v1-ml39-ojq8g/?utm_source=facebook&utm_medium=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D_01&utm_campaign=%5BHF%5D%5BCBO%5D%5BBID%5D%5BCATALOG%5D%5BTE37%5D%5BEMH%5D%5BAD99-H3-V1-HSG-ALPHA%5D%5Bb+e+m+fotografias+CA+07%5D+0712+1-5-4&utm_content=%5BAD99-H3-V1-HSG-ALPHA%5D+%5Bb+e+m+fotografias+CA+07%5D&utm_term=Facebook_Mobile_Feed&rtkcid=6b1bd50c901254abd5933411&rtkcmpid=6b104f4144dbf6750341c09e",
+       "pct": 1.3,
+       "vsl_id": "6b13917e748427e7709c6592",
+       "vsl_player_url": "https://player.ovelho.pro/?https://cdn.converteai.net/96726dd7-f5c4-4a37-b3f8-437add73b609/6b13917e748427e7709c6592/main.m3u8"
+      }
+     ]
+    }
+   ],
+   "previous_products": [
+    {
+     "product": "HoneyFil",
+     "pct": 99.9
+    }
+   ],
+   "checkout": "CartPanda",
+   "price": "6 potes · $294",
+   "new_product": "não",
+   "new_vsl": "sim, mais uma página de HoneyFil entrou",
+   "active_ads": [
+    {
+     "library": "formgaze.com",
+     "short_name": "formgaze.com",
+     "active_ads": "560",
+     "count_date": "09/12",
+     "previous": null,
+     "previous_date": null,
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22FORMGAZE.COM%22&search_type=keyword_exact_phrase&sort_data[direction]=desc&sort_data[mode]=total_impressions",
+     "shown_on_card": true
+    }
+   ],
+   "new_urls_today": [],
+   "fields": {
+    "rotation": {
+     "text": "HoneyFil 100% (11/12 07:00) · em 4 páginas: 94,9%, 2,5%, 1,3% e 1,3%",
+     "changed": false
+    },
+    "pages_front": {
+     "text": "3 páginas de HoneyFil; a página de Horse Jelly Peak foi removida",
+     "changed": false
+    },
+    "active_ads": {
+     "text": "formgaze.com 560",
+     "changed": false
+    },
+    "new_product": {
+     "text": "não",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "sim, mais uma página de HoneyFil entrou",
+     "changed": false
+    },
+    "price": {
+     "text": "6 potes · $294",
+     "changed": false
+    },
+    "checkout": {
+     "text": "CartPanda",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [],
+   "notes": []
+  },
+  {
+   "key": "acharaf",
+   "name": "Acharaf",
+   "variant": null,
+   "type": "pages",
+   "status": "sem_link_de_rotacao",
+   "status_label": "sem link de rotação",
+   "changed_today": true,
+   "change_summary": "ads",
+   "reading_brt": null,
+   "execution_id": null,
+   "rotation_link": null,
+   "rotation_valid_until_brt": null,
+   "products": [],
+   "previous_products": [],
+   "checkout": "PagAmerican",
+   "price": "$158 / $207 / $294 (último fluxo aberto, 30/11)",
+   "new_product": "sem produto novo",
+   "new_vsl": "—",
+   "active_ads": [
+    {
+     "library": "nextlife.site",
+     "short_name": "nextlife.site",
+     "active_ads": "~9.300",
+     "count_date": "11/12",
+     "previous": "~7.500",
+     "previous_date": "07/12",
+     "products": [
+      "Red Horse",
+      "Stallion Gelatin"
+     ],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=nextlife.site&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc&source=fb-logo",
+     "shown_on_card": true
+    },
+    {
+     "library": "go-pixelora.site",
+     "short_name": "go-pixelora.site",
+     "active_ads": "~4.900",
+     "count_date": "11/12",
+     "previous": "~8.500",
+     "previous_date": "07/12",
+     "products": [
+      "Red Horse"
+     ],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=go-pixelora.site&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc&source=fb-logo",
+     "shown_on_card": true
+    },
+    {
+     "library": "wellnesstherapy.digital",
+     "short_name": "wellnesstherapy.digital",
+     "active_ads": "~3.400",
+     "count_date": "11/12",
+     "previous": "~900",
+     "previous_date": "07/12",
+     "products": [
+      "Red Horse"
+     ],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=wellnesstherapy.digital&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc&source=fb-logo",
+     "shown_on_card": true
+    },
+    {
+     "library": "go-stonepathway.site",
+     "short_name": "go-stonepathway.site",
+     "active_ads": "~730",
+     "count_date": "11/12",
+     "previous": "~690",
+     "previous_date": "07/12",
+     "products": [
+      "Red Horse"
+     ],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=go-stonepathway.site&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": true
+    },
+    {
+     "library": "go-glenwood.site",
+     "short_name": "go-glenwood.site",
+     "active_ads": "0",
+     "count_date": "11/12",
+     "previous": "~1.400",
+     "previous_date": "07/12",
+     "products": [
+      "Red Horse",
+      "Horse Jelly Peak"
+     ],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22go-glenwood.site%22&search_type=keyword_exact_phrase&sort_data[direction]=desc&sort_data[mode]=total_impressions&source=fb-logo",
+     "shown_on_card": false
+    },
+    {
+     "library": "forcecore.site",
+     "short_name": "forcecore.site",
+     "active_ads": "0",
+     "count_date": "11/12",
+     "previous": "~480",
+     "previous_date": "07/12",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=forcecore.site&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc&source=fb-logo",
+     "shown_on_card": false
+    },
+    {
+     "library": "purehealthnest.site",
+     "short_name": "purehealthnest.site",
+     "active_ads": "0",
+     "count_date": "11/12",
+     "previous": "0",
+     "previous_date": "07/12",
+     "products": [
+      "Red Horse"
+     ],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=purehealthnest.site&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc&source=fb-logo",
+     "shown_on_card": false
+    },
+    {
+     "library": "go-bodyharmony.site",
+     "short_name": "go-bodyharmony.site",
+     "active_ads": "0",
+     "count_date": "11/12",
+     "previous": null,
+     "previous_date": null,
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=go-bodyharmony.site&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc&source=fb-logo",
+     "shown_on_card": false
+    },
+    {
+     "library": "go-urbanflow.site",
+     "short_name": "go-urbanflow.site",
+     "active_ads": "0",
+     "count_date": "11/12",
+     "previous": null,
+     "previous_date": null,
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=go-urbanflow.site&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc&source=fb-logo",
+     "shown_on_card": false
+    }
+   ],
+   "new_urls_today": [],
+   "fields": {
+    "rotation": {
+     "text": "sem rotação nova",
+     "changed": false
+    },
+    "pages_front": {
+     "text": "—",
+     "changed": false
+    },
+    "active_ads": {
+     "text": "(11/12, vs 07/12 · 5 domínios zerados) · nextlife.site ~7.500 → ~9.300 · go-pixelora.site ~8.500 → ~4.900 · wellnesstherapy.digital ~900 → ~3.400 · go-stonepathway.site ~690 → ~730",
+     "changed": true
+    },
+    "new_product": {
+     "text": "sem produto novo",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "—",
+     "changed": false
+    },
+    "price": {
+     "text": "$158 / $207 / $294 (último fluxo aberto, 30/11)",
+     "changed": false
+    },
+    "checkout": {
+     "text": "PagAmerican",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [
+    "assets/horsejelly.webp",
+    "assets/redhorse.webp",
+    "assets/stalliongel.webp"
+   ],
+   "notes": [
+    {
+     "title": "Rotação",
+     "text": "sem rotação nova (a última rotação do Acharaf venceu em 18/11)",
+     "links": [],
+     "images": []
+    },
+    {
+     "title": "Leitura de 11/12",
+     "text": "sem produto novo; 4 domínios com anúncios ativos e 5 zerados",
+     "links": [],
+     "images": []
+    },
+    {
+     "title": "Potes",
+     "text": "Red Horse · Horse Jelly Peak · Stallion Gelatin",
+     "links": [],
+     "images": [
+      "assets/redhorse.webp",
+      "assets/horsejelly.webp",
+      "assets/stalliongel.webp"
+     ]
+    },
+    {
+     "title": "Preços e kits",
+     "text": "2 potes $158 · 3 potes $207 · 6 potes $294 (último fluxo aberto, 30/11)",
+     "links": [],
+     "images": []
+    },
+    {
+     "title": "Checkout · PagAmerican",
+     "text": "Página (último fluxo aberto, 30/11) | Botões do checkout PagAmerican · wellnesstherapy.digital/ml2504 · Red Horse https://www.wellnesstherapy.digital/ml2504?sid=pagameric&rtkcid=6b0d5b792db8e3d2559ebe4c&rtkcmpid=6aeb2990b776ee2518d235d7 | 2 potes click/49 · 3 potes click/50 · 6 potes click/51 · go-pixelora.site/rdtml25 · Red Horse https://www.go-pixelora.site/rdtml25?sid=pagameric&rtkcid=6b0d5bc246fc03ac7b07e8b2&rtkcmpid=6ad8e563ff3f340b1fc5ba10 | 2 potes click/67 · 3 potes click/68 · 6 potes click/69",
+     "links": [
+      "https://www.wellnesstherapy.digital/ml2504?sid=pagameric&rtkcid=6b0d5b792db8e3d2559ebe4c&rtkcmpid=6aeb2990b776ee2518d235d7",
+      "https://trk.wellnesstherapy.digital/click/49",
+      "https://trk.wellnesstherapy.digital/click/50",
+      "https://trk.wellnesstherapy.digital/click/51",
+      "https://www.go-pixelora.site/rdtml25?sid=pagameric&rtkcid=6b0d5bc246fc03ac7b07e8b2&rtkcmpid=6ad8e563ff3f340b1fc5ba10",
+      "https://trk.go-pixelora.site/click/67",
+      "https://trk.go-pixelora.site/click/68",
+      "https://trk.go-pixelora.site/click/69"
+     ],
+     "images": []
+    }
+   ]
+  },
+  {
+   "key": "futhold-nervos",
+   "name": "Futhold",
+   "variant": "nervos",
+   "type": "pages",
+   "status": "dados_antigos",
+   "status_label": "dados de 08/12",
+   "changed_today": false,
+   "change_summary": null,
+   "reading_brt": "08/12/2026 07:00",
+   "execution_id": 9228,
+   "rotation_link": "https://lisa.ovelho.pro/p/b4cb9815-cb15-4bc7-ae96-efed324f17d6",
+   "rotation_valid_until_brt": "08/12/2026 21:47",
+   "products": [
+    {
+     "product": "FlowNerves",
+     "label": "FlowNerves",
+     "pct": 65.0,
+     "color": "#3EC6D8",
+     "pages": [
+      {
+       "url": "nervepaincrgc.online/abcl2fwnawr",
+       "full_url": "https://nervepaincrgc.online/abcl2fwnawr/?utm_source=facebook&utm_medium=FB+-+Quietnerves+-+Conjunto+10+-+BS+-+09%2F11&utm_campaign=Quietnerves+-+Bidcap+-+333AFF164+-+09%2F11&utm_content=FB+-+Quietnerves+-+201+-+PF+-+BS+-+H2&utm_term=Facebook_Mobile_Feed&rtkcid=6b17d760be8fb43226dff0b9&rtkcmpid=6a6224f94d4314fffbd1065f&rtkupdclickid=6b17d760be8fb43226dff0b9",
+       "pct": 65.0,
+       "vsl_id": null,
+       "vsl_player_url": null
+      }
+     ]
+    },
+    {
+     "product": "Manuka Nerve",
+     "label": "Manuka Nerve",
+     "pct": 35.0,
+     "color": "#E0A325",
+     "pages": [
+      {
+       "url": "nervepaincrgc.online/manuka",
+       "full_url": "https://nervepaincrgc.online/manuka/?utm_source=facebook&utm_medium=FB+-+Quietnerves+-+Conjunto+10+-+BS+-+09%2F11&utm_campaign=Quietnerves+-+Bidcap+-+333AFF164+-+09%2F11&utm_content=FB+-+Quietnerves+-+201+-+PF+-+BS+-+H2&utm_term=Facebook_Mobile_Feed&rtkcid=6b17d753aa4a751a6352b77b&rtkcmpid=6a6224f94d4314fffbd1065f&rtkupdclickid=6b17d753aa4a751a6352b77b",
+       "pct": 35.0,
+       "vsl_id": null,
+       "vsl_player_url": null
+      }
+     ]
+    }
+   ],
+   "previous_products": [
+    {
+     "product": "FlowNerves",
+     "pct": 65.0
+    },
+    {
+     "product": "Manuka Nerve",
+     "pct": 35.0
+    }
+   ],
+   "checkout": "BuyGoods (inalterado)",
+   "price": "$158 / $207 / $294 (inalterado)",
+   "new_product": "não",
+   "new_vsl": "não",
+   "active_ads": [
+    {
+     "library": "página Kate Bright",
+     "short_name": "Kate Bright",
+     "active_ads": "~2",
+     "count_date": "07/12",
+     "previous": "~51",
+     "previous_date": "22/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=116242767318914",
+     "shown_on_card": true
+    },
+    {
+     "library": "página Olivia Reynolds",
+     "short_name": "Olivia Reynolds",
+     "active_ads": "0",
+     "count_date": "07/12",
+     "previous": "0",
+     "previous_date": "22/11",
+     "products": [],
+     "library_url": null,
+     "shown_on_card": false
+    },
+    {
+     "library": "página Robin Turner",
+     "short_name": "Robin Turner",
+     "active_ads": "~5",
+     "count_date": "07/12",
+     "previous": null,
+     "previous_date": null,
+     "products": [],
+     "library_url": null,
+     "shown_on_card": false
+    }
+   ],
+   "new_urls_today": [],
+   "fields": {
+    "rotation": {
+     "text": "FlowNerves 65,0% · Manuka Nerve 35,0% (08/12 07:00) · dados de 08/12",
+     "changed": false
+    },
+    "pages_front": {
+     "text": "mesmas 2 páginas da semana",
+     "changed": false
+    },
+    "active_ads": {
+     "text": "Kate Bright ~2 (eram ~51 em 22/11)",
+     "changed": false
+    },
+    "new_product": {
+     "text": "não",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "não",
+     "changed": false
+    },
+    "price": {
+     "text": "$158 / $207 / $294 (inalterado)",
+     "changed": false
+    },
+    "checkout": {
+     "text": "BuyGoods (inalterado)",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [
+    "assets/flownerves.webp",
+    "assets/manuka.webp"
+   ],
+   "notes": [
+    {
+     "title": "Potes",
+     "text": "FlowNerves · Manuka Nerve",
+     "links": [],
+     "images": [
+      "assets/flownerves.webp",
+      "assets/manuka.webp"
+     ]
+    },
+    {
+     "title": "VSL",
+     "text": "mesmas VSLs da semana: uma de FlowNerves e uma de Manuka Nerve (a rotação guarda a página em arquivo protegido, sem link direto de vídeo)",
+     "links": [],
+     "images": []
+    },
+    {
+     "title": "Preços e kits · checkout",
+     "text": "Kit | FlowNerves · BuyGoods (conta 13808) | Manuka Nerve · BuyGoods (conta 14140) · 2 potes · $158 | checkout 2 potes | checkout 2 potes · 3 potes · $207 | checkout 3 potes | checkout 3 potes · 6 potes · $294 | checkout 6 potes | checkout 6 potes",
+     "links": [
+      "https://buygoods.com/secure/checkout.html?account_id=13808&product_codename=flo2&redirect=aHR0cHM6Ly9iZy5mbG93bmVydmVzLmNvbS9mYi1mZTEyMy1mbi8=",
+      "https://buygoods.com/secure/checkout.html?account_id=14140&product_codename=man2&redirect=aHR0cDovL21hbnVrYW5lcnZlLmNvbS8yM2J1cDE=",
+      "https://buygoods.com/secure/checkout.html?account_id=13808&product_codename=flo3&redirect=aHR0cHM6Ly9iZy5mbG93bmVydmVzLmNvbS9mYi1mZTEyMy1mbi8=",
+      "https://buygoods.com/secure/checkout.html?account_id=14140&product_codename=man3&redirect=aHR0cDovL21hbnVrYW5lcnZlLmNvbS8yM2J1cDE=",
+      "https://buygoods.com/secure/checkout.html?account_id=13808&product_codename=flo6&redirect=aHR0cHM6Ly9iZy5mbG93bmVydmVzLmNvbS9mYS1mZTYtZm4v",
+      "https://buygoods.com/secure/checkout.html?account_id=14140&product_codename=man6&redirect=aHR0cDovL21hbnVrYW5lcnZlLmNvbS82YnVwMQ=="
+     ],
+     "images": []
+    }
+   ]
+  },
+  {
+   "key": "futhold-slimzol",
+   "name": "Futhold",
+   "variant": "Slimzol",
+   "type": "pages",
+   "status": "dados_antigos",
+   "status_label": "dados de 08/12",
+   "changed_today": false,
+   "change_summary": null,
+   "reading_brt": "08/12/2026 07:00",
+   "execution_id": 9234,
+   "rotation_link": "https://lisa.ovelho.pro/p/d02bc764-dc74-4d89-a951-3f00721401a2",
+   "rotation_valid_until_brt": "08/12/2026 21:51",
+   "products": [
+    {
+     "product": "Slimzol",
+     "label": "Slimzol",
+     "pct": 100.0,
+     "color": "#e6568c",
+     "pages": [
+      {
+       "url": "slimzolwl.online/sl3slim",
+       "full_url": "https://slimzolwl.online/sl3slim/?twrclid=104430130763744768&rtkcid=6b17d9d84eee3ef067580161&rtkcmpid=6aff54deec3ae9261cc13c4e&rtkupdclickid=6b17d9d84eee3ef067580161&clickid=6b17d9d84eee3ef067580161",
+       "pct": 100.0,
+       "vsl_id": null,
+       "vsl_player_url": null
+      }
+     ]
+    }
+   ],
+   "previous_products": [
+    {
+     "product": "Slimzol",
+     "pct": 100.0
+    }
+   ],
+   "checkout": "JVZoo",
+   "price": "$158 / $207 / $294",
+   "new_product": "—",
+   "new_vsl": "—",
+   "active_ads": [
+    {
+     "library": "slimzolwl.online",
+     "short_name": "",
+     "active_ads": "0",
+     "count_date": "07/12",
+     "previous": null,
+     "previous_date": null,
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22SLIMZOLWL.ONLINE%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": true
+    }
+   ],
+   "new_urls_today": [],
+   "fields": {
+    "rotation": {
+     "text": "Slimzol 100% (08/12 07:00) · dados de 08/12",
+     "changed": false
+    },
+    "pages_front": {
+     "text": "só a página do Slimzol",
+     "changed": false
+    },
+    "active_ads": {
+     "text": "0 (domínio da LP não aparece nos anúncios)",
+     "changed": false
+    },
+    "new_product": {
+     "text": "—",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "—",
+     "changed": false
+    },
+    "price": {
+     "text": "$158 / $207 / $294",
+     "changed": false
+    },
+    "checkout": {
+     "text": "JVZoo",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [
+    "assets/slimzol.webp"
+   ],
+   "notes": [
+    {
+     "title": "Pote",
+     "text": "Slimzol",
+     "links": [],
+     "images": [
+      "assets/slimzol.webp"
+     ]
+    },
+    {
+     "title": "VSL",
+     "text": "mesma VSL do Slimzol (a rotação guarda a página em arquivo protegido, sem link direto de vídeo)",
+     "links": [],
+     "images": []
+    },
+    {
+     "title": "Preços e kits · checkout",
+     "text": "Kit | Preço | Checkout JVZoo · 2 potes | $158 + $19,99 de frete no checkout | checkout 2 potes · 3 potes | $207 + $19,99 de frete no checkout | checkout 3 potes · 6 potes | $294 frete grátis | checkout 6 potes",
+     "links": [
+      "https://www.jvzoo.com/b/119053/459105/99?src=yOj909O&aid=3633133",
+      "https://www.jvzoo.com/b/119053/459149/99?src=yOj909O&aid=3633133",
+      "https://www.jvzoo.com/b/119053/459151/99?src=yOj909O&aid=3633133"
+     ],
+     "images": []
+    }
+   ]
+  },
+  {
+   "key": "pareto",
+   "name": "Pareto",
+   "variant": "SodaTide",
+   "type": "pages",
+   "status": "dados_antigos",
+   "status_label": "dados de 08/12",
+   "changed_today": false,
+   "change_summary": null,
+   "reading_brt": "08/12/2026 07:00",
+   "execution_id": 7814,
+   "rotation_link": "https://lisa.ovelho.pro/r/21e3be5a-dbd7-4fb7-87fc-101629a5832e",
+   "rotation_valid_until_brt": "08/12/2026 22:03",
+   "products": [
+    {
+     "product": "SodaTide",
+     "label": "Black Friday",
+     "pct": 83.3,
+     "color": "#4fae7c",
+     "pages": [
+      {
+       "url": "hypervitals.com/sodatide-mp-158",
+       "full_url": "https://hypervitals.com/sodatide-mp-158/?utm_content=27-ED-HUD-EL-H1&utm_medium=Facebook_Mobile_Reels&utm_campaign=%5B49F5-53CE5D%5D-%5BLIMA%5D-%5B13-09%5D-%5BCP005%5D-%5BLL090313%2F03%5D-%5B1-200-1%5D&rtkcid=6b17d7afaa4a751a6352c732&rtkcmpid=6aecdc4ee11df2fc27752521&rtkupdclickid=6b17d7afaa4a751a6352c732",
+       "pct": 83.3,
+       "vsl_id": null,
+       "vsl_player_url": null
+      }
+     ]
+    },
+    {
+     "product": "SodaTide",
+     "label": "Christmas Sale",
+     "pct": 16.7,
+     "color": "#9fdcb9",
+     "pages": [
+      {
+       "url": "hypervitals.com/sodatide-mp-15-8-3-natal-15-9-3",
+       "full_url": "https://hypervitals.com/sodatide-mp-15-8-3-natal-15-9-3/?utm_content=27-ED-HUD-EL-H1&utm_medium=Facebook_Mobile_Reels&utm_campaign=%5B49F5-53CE5D%5D-%5BLIMA%5D-%5B13-09%5D-%5BCP005%5D-%5BLL090313%2F03%5D-%5B1-200-1%5D&rtkcid=6b17d7c7aa4a751a6352cb4b&rtkcmpid=6aecdc4ee11df2fc27752521&rtkupdclickid=6b17d7c7aa4a751a6352cb4b",
+       "pct": 16.7,
+       "vsl_id": null,
+       "vsl_player_url": null
+      }
+     ]
+    }
+   ],
+   "previous_products": [
+    {
+     "product": "SodaTide",
+     "pct": 83.3
+    },
+    {
+     "product": "SodaTide",
+     "pct": 16.7
+    }
+   ],
+   "checkout": "BuyGoods; a Christmas Sale usa outra conta (13651)",
+   "price": "$98 / $117 / $174, igual nas duas",
+   "new_product": "não",
+   "new_vsl": "não",
+   "active_ads": [
+    {
+     "library": "activatemycelium",
+     "short_name": "activatemycelium",
+     "active_ads": "0",
+     "count_date": "07/12",
+     "previous": "~750",
+     "previous_date": "22/11",
+     "products": [],
+     "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=%22TRACK.ACTIVATEMYCELIUM.COM%22&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+     "shown_on_card": true
+    }
+   ],
+   "new_urls_today": [],
+   "fields": {
+    "rotation": {
+     "text": "Black Friday 83,3% · Christmas Sale 16,7% (08/12 07:00) · dados de 08/12",
+     "changed": false
+    },
+    "pages_front": {
+     "text": "mesmas 2 páginas (Black Friday e Christmas Sale)",
+     "changed": false
+    },
+    "active_ads": {
+     "text": "activatemycelium 0 (eram ~750 em 22/11)",
+     "changed": false
+    },
+    "new_product": {
+     "text": "não",
+     "changed": false
+    },
+    "new_vsl": {
+     "text": "não",
+     "changed": false
+    },
+    "price": {
+     "text": "$98 / $117 / $174, igual nas duas",
+     "changed": false
+    },
+    "checkout": {
+     "text": "BuyGoods; a Christmas Sale usa outra conta (13651)",
+     "changed": false
+    },
+    "ad_creative": {
+     "text": "—",
+     "changed": false
+    }
+   },
+   "pot_images": [
+    "assets/pareto-bf.webp",
+    "assets/pareto-xmas.webp",
+    "assets/sodatide.webp"
+   ],
+   "notes": [
+    {
+     "title": "Pote",
+     "text": "SodaTide",
+     "links": [],
+     "images": [
+      "assets/sodatide.webp"
+     ]
+    },
+    {
+     "title": "VSL",
+     "text": "duas VSLs, uma por página: a Christmas Sale tem outra abertura (estúdio de Natal). Sem VSL nova desde 07/12",
+     "links": [],
+     "images": []
+    },
+    {
+     "title": "Preços e kits · checkout",
+     "text": "Kit | Preço (igual nas duas) | Botão da página · 2 potes | $98 | lp.hypervitals.com/click/1 · 3 potes | $117 frete grátis | lp.hypervitals.com/click/3 · 6 potes | $174 frete grátis | lp.hypervitals.com/click/2 · Checkout BuyGoods: Black Friday na conta 12501 · Christmas Sale na conta 13651. O checkout abre pelo botão da página.",
+     "links": [
+      "https://lp.hypervitals.com/click/1",
+      "https://lp.hypervitals.com/click/3",
+      "https://lp.hypervitals.com/click/2"
+     ],
+     "images": []
+    },
+    {
+     "title": "Prints das páginas de oferta",
+     "text": "Black Friday · faixa e kits · Christmas Sale · faixa e kits",
+     "links": [],
+     "images": [
+      "assets/pareto-bf.webp",
+      "assets/pareto-xmas.webp"
+     ]
+    }
+   ]
+  }
+ ]
+}

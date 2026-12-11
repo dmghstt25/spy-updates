@@ -1,0 +1,15 @@
+# Vault de Funil
+
+> Atualização diária das rotações dos players de ofertas Nutra (Ralph, Kevin, Wave, Iron, Acharaf, Futhold, Pareto) + histórico. Dia atual: 11/12/2026. Horários em BRT (UTC-3).
+
+## Leia primeiro
+- [data/latest.md](data/latest.md): atualização mais recente em Markdown (ideal para LLM).
+- [data/latest.json](data/latest.json): mesma atualização em JSON estruturado (campo _schema explica cada campo).
+- [data/history.json](data/history.json): todos os dias no mesmo formato (mais novo primeiro).
+
+## Página humana
+- [index.html](index.html): aba "Atualização Atual" + aba "Vault" (histórico por dia). O JSON completo também está embutido em <script id="vault-data" type="application/json">.
+
+## Regras de leitura
+- status "dados_antigos" = rotação sem leitura nova; o rótulo mostra a data da última leitura ("dados de dd/mm").
+- URLs em full_url estão completas, com todos os parâmetros; use assim.
